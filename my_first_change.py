@@ -1,0 +1,1 @@
+Hii I am Shubham you know sometimes same theory not works as same my point is every times if boys make one step towards gilrs it doesnt means they are creepy and not good. sometimes its likely a destiny like people want to do job in faang company but they got the company which is unbelievable like google. 
